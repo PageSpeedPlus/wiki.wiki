@@ -89,13 +89,13 @@ Installiert ein WP-CLI-Paket.
 
 ```bash
 # Installieren Sie die neueste Entwicklungsversion aus dem Paketindex.
-wp package install wp-cli/server-command
+wp package install geekpress/wp-rocket-cli
 
 # Installieren Sie die neueste stabile Version.
 wp package install wp-cli/server-command:@stable
 
 # Installieren Sie ein Paket, das unter einer Git-URL gehostet wird.
-wp package install git@github.com:runcommand/hook.git
+wp package install git@github.com:wp-cli/wp-super-cache-cli.git
 
 # Installieren Sie ein Paket in einer.zip-Datei.
 wp package install google-sitemap-generator-cli.zip
