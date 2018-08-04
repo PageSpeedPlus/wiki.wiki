@@ -1,5 +1,54 @@
 ## WP-Cli Kommandos
 
+* wp admin	
+* wp cache
+* wp cap	
+* wp cli
+* wp comment	
+* wp config
+* wp core	
+* wp cron	
+* wp db
+* wp dist-archive	
+* wp embed	
+* wp eval	
+* wp eval-file
+* wp export
+* wp find	
+* wp help
+* wp import
+* wp language
+* wp media
+* wp menu	
+* wp network	
+* wp option	
+* [wp package](#wp-package)
+  * [wp package browse](#wp-package-browse)
+  * [wp package install](#wp-package-install)
+  * [wp package list](#wp-package-list)
+  * [wp package path](#wp-package-path)
+  * [wp package uninstall](#wp-package-uninstall)
+  * [wp package update](#wp-package-update)
+* wp plugin	
+* wp post	
+* wp post-type	
+* wp profile	
+* wp rewrite	
+* wp role	
+* wp scaffold	
+* wp search-replace	
+* wp server
+* wp shell	
+* wp sidebar	
+* wp site	
+* wp super-admin	
+* wp taxonomy	
+* wp term	
+* wp theme	
+* wp transient	
+* wp user	
+* wp widget	
+
 ### wp package
 
 * [developer.wordpress.org](https://developer.wordpress.org/cli/commands/package/)
