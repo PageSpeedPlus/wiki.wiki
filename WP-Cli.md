@@ -2,6 +2,8 @@
 
 ### wp package
 
+* [developer.wordpress.org](https://developer.wordpress.org/cli/commands/package/)
+
 Pakete müssen ein gültiges Composer-Paket sein und können als:
 
 * Paketname aus dem Paketindex von WP-CLI. 
@@ -37,16 +39,16 @@ Durchsucht WP-CLI-Pakete, die zur Installation verfügbar sind.
 Installiert ein WP-CLI-Paket.
 
 ```bash
-# Install the latest development version from the package index.
+# Installieren Sie die neueste Entwicklungsversion aus dem Paketindex.
 wp package install wp-cli/server-command
 
-# Install the latest stable version.
+# Installieren Sie die neueste stabile Version.
 wp package install wp-cli/server-command:@stable
 
-# Install a package hosted at a git URL.
+# Installieren Sie ein Paket, das unter einer Git-URL gehostet wird.
 wp package install git@github.com:runcommand/hook.git
 
-# Install a package in a .zip file.
+# Installieren Sie ein Paket in einer.zip-Datei.
 wp package install google-sitemap-generator-cli.zip
 ```
 
