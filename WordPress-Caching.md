@@ -1,3 +1,11 @@
+# WordPress Caching
+
+* FastCGI Caching
+* WP Rocket
+* WP Super Cache
+* Cache Enabler
+* W3 Total Cache
+
 ## WordPress FastCGI Caching
 
 ### Verwenden von Ramdisk (tmpfs) für zwischengespeicherten Inhalt
@@ -97,7 +105,7 @@ nginx -t && service nginx reload
 
 ***
 
-## WooCommerce Window Shopping Caching Technik
+### WooCommerce Window Shopping Caching Technik
 
 Dieser Artikel beschreibt eine sehr aggressive ganzseitige Caching-Techniken für Woo-Commerce-Stores.
 
@@ -105,7 +113,7 @@ Wir verwenden diese Technik seit langer Zeit und haben sogar darüber auf dem Wo
 
 [Scaling WooCommerce - WordCamp Mumbai 2016](https://www.slideshare.net/rtcamp/scaling-woocommerce-wordcamp-mumbai-2016)
 
-### Nginx-Konfiguration
+#### Nginx-Konfiguration
 
 Unten ist fast vollständige Nginx-Konfiguration. Da es viele verschiedene Möglichkeiten gibt, die Nginx-Konfiguration zu schreiben, mag Ihnen Folgendes seltsam erscheinen.
 
@@ -183,9 +191,9 @@ server {
 }
 ```
 
-### Wie es funktioniert?
+#### Wie es funktioniert?
 
-#### Cache Produktseiten
+##### Cache Produktseiten
 
 Die folgende Zeile hat keine /products.*-Seite. Dies weist Nginx an, standardmäßig alle Produktseiten zwischenzuspeichern. Stellen Sie sicher, dass Ihre Store-URL nicht von Nginx Cache BYPASS ist.
 
@@ -198,7 +206,7 @@ if ($request_uri ~* "(/shop.*|/cart.*|/my-account.*|/checkout.*|/addons.*|/wp-ad
 }
 ```
 
-#### Stoppen Sie das Caching, sobald ein Besucher etwas zum Warenkorb hinzufügt
+##### Stoppen Sie das Caching, sobald ein Besucher etwas zum Warenkorb hinzufügt
 
 WooCommerce verwendet einen Cookie woocommerce_items_in_cart, um zu verfolgen, ob etwas zum Warenkorb hinzugefügt wurde. Es ist standardmäßig 0 (Null). Der Wert ändert sich auf "1" (eins), sobald ein Besucher das erste Produkt in den Warenkorb legt. Der Wert bleibt "1", auch wenn ein Benutzer mehr Artikel zum Warenkorb hinzufügt. Der Cookie wird als Binärflag verwendet.
 
@@ -210,7 +218,7 @@ if ( $cookie_woocommerce_items_in_cart = "1" ){
 
 Das obige Code-Snippet beginnt, den Cache zu überspringen, sobald das erste Element zum Warenkorb hinzugefügt wird.
 
-#### Verhindern Sie einzigartige WooCommerce-Session für "Schaufensterbummler"
+##### Verhindern Sie einzigartige WooCommerce-Session für "Schaufensterbummler"
 
 WooCommerce legt standardmäßig einen Sitzungscookie für jeden neuen Besucher fest.
 
@@ -229,7 +237,7 @@ if ($skip_cache = 0 ) {
 }
 ```
 
-#### Verfolgen Sie WooCommerce-Sessions für "echte Käufer"
+##### Verfolgen Sie WooCommerce-Sessions für "echte Käufer"
 
 Die dritte Zeile im obigen Codeblock hat eine Variable `$rt_session`. Dies ist eine benutzerdefinierte NGINX-Variable, die den gleichen Wert hat, wenn zwischengespeicherte Seiten bedient werden sollen.
 
@@ -251,7 +259,7 @@ Oben setzen Sie `$rt_session` im Wesentlichen auf `wp_woocommerce_session_` id.
 
 Diese Variable wird bei jeder Anfrage gesetzt, aber die Zeilenmenge $ rt_session ""; Im vorherigen Schritt stellen wir sicher, dass wir keinen eindeutigen Cache-Schlüssel für "Schaufensterkäufer" haben. Dies vermeidet eine Cache-Fragmentierung.
 
-### Anmerkungen
+#### Anmerkungen
 
 Diese Technik könnte einige WooCommerce Addons zerstören, die von Anfang an von wp_woocommerce_session abhängig sind. In Wirklichkeit habe ich noch kein einziges Addon gesehen. Aber wir haben kaum ein Dutzend WooCommerce-Addons getestet.
 
@@ -259,6 +267,10 @@ Links:
 
 * [WooCommerce Window Shopping Caching Technique](https://easyengine.io/tutorials/wordpress/woocommerce-window-shopping-caching-technique/)
 * [Scaling WooCommerce - WordCamp Mumbai 2016](https://www.slideshare.net/rtcamp/scaling-woocommerce-wordcamp-mumbai-2016)
+
+
+***
+
 
 ## WP-Rocket
 
