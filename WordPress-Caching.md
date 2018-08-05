@@ -1,10 +1,10 @@
 # WordPress Caching
 
-* FastCGI Caching
-* WP Rocket
-* WP Super Cache
-* Cache Enabler
-* W3 Total Cache
+* [FastCGI Caching](#wordpress-fastcgi-caching)
+* [WP Rocket](#wp-rocket)
+* [WP Super Cache](#wp-super-cache)
+* [Cache Enabler](#cache-enabler)
+* [W3 Total Cache](#w3-total-cache)
 
 ## WordPress FastCGI Caching
 
