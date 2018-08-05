@@ -637,3 +637,5 @@ Hier sind ohne weiteres die 5 URL-Rewrite-Regeln für den Cache Enabler in `web.
 
 </outboundRules>
 ```
+
+## W3 Total Cache
