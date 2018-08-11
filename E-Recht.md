@@ -4,6 +4,8 @@ Gleichwohl ist der Vermerk (bestehend aus dem Wort „Copyright“ oder dem Zeic
 
 * [Wikipedia](https://de.wikipedia.org/wiki/Alle_Rechte_vorbehalten)
 
+**HTML**
+
 ```html
 <div id="footer-copyright">
 	<div id="footer-copyright-inner">
@@ -12,6 +14,11 @@ Gleichwohl ist der Vermerk (bestehend aus dem Wort „Copyright“ oder dem Zeic
 	</div>
 	<!-- #footer-copyright-inner -->
 </div>
+```
+
+**CSS**
+
+```css
 <style>
 	#footer-copyright {
 	    background: #313131;
